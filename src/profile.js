@@ -11,9 +11,9 @@ function formatProfile(profile) {
 }
 
 const profile = createProfile(
-  "GitHub 太郎",
+  "中薗圭汰",
   "ハンズオン参加者",
-  "GitHub の使い方を練習しています。"
+  "githubの使い方を練習しています。仕組みを理解できるよう頑張ります。"
 );
 
 console.log(formatProfile(profile));
